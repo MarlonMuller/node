@@ -1,0 +1,1 @@
+console.log('Essa é a segunda aula na prática de Javascript com node')
